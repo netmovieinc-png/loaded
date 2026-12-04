@@ -405,7 +405,7 @@
               "icon_type": "image",
               "icon_img": "https://raw.githubusercontent.com/netmovieinc-png/loaded/main/assets/logos/xwi6r8b.png",
               "btn_text": "Visit ›",
-              "enabled": true,
+              "enabled": false,
               "order": 3
             }
           ]
