@@ -23,10 +23,10 @@
 "ntanmo_url" : "https://github.com/jamestom986/Netmovie/releases/download/Ntanm-1.0/NetAnimo-1.0.apk",
 "ntanmo_ver" : "1.0",
 
-"ntdrma_cod" : 1,
-"ntdrma_des" : "New Version is Available!",
-"ntdrma_url" :  "https://github.com/Rano999/moviepg/releases/download/Netdrama-1.1/NetDrama-1.2.apk",
-"ntdrma_ver" : "1.0",
+"ntdrma_cod" : 3,
+"ntdrma_des" : "what's new: \n• Server issue fixes and performance improvements.",
+"ntdrma_url" :  "https://github.com/Rano999/moviepg/releases/download/Netdrama-5.1/NetDrama-5.1.apk",
+"ntdrma_ver" : "5.1",
 
 "netmovie_ver": "5.5",
 "netmovie_url": "https://github.com/Rano999/moviepg/releases/download/netmovie-3/NetMovie-3.0.apk",
