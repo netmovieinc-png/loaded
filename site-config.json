@@ -157,7 +157,7 @@
               ],
               "feature_check_color": "#7c3aed",
               "feature_check_bg": "rgba(124,58,237,0.15)",
-              "enabled": false,
+              "enabled": true,
               "order": 2
             },
             {
