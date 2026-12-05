@@ -397,15 +397,15 @@
             },
             {
               "id": "web-netanimo",
-              "name": "Visit NetAnimo",
-              "url": "https://animo.netmovie.site/",
-              "description": "Anime streaming — sub, dub & Hindi dubbed",
-              "badge": "NetAnimo",
+              "name": "Visit NetPlay",
+              "url": "https://play.netmovie.site/",
+              "description": "NetPlay – Free Online Streaming in Multiple Languages zero ads",
+              "badge": "Alternative",
               "icon": "⛩️",
               "icon_type": "image",
               "icon_img": "https://raw.githubusercontent.com/netmovieinc-png/loaded/main/assets/logos/xwi6r8b.png",
               "btn_text": "Visit ›",
-              "enabled": false,
+              "enabled": true,
               "order": 3
             }
           ]
