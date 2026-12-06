@@ -398,7 +398,7 @@
             {
               "id": "web-netanimo",
               "name": "Visit NetPlay",
-              "url": "https://play.netmovie.site/",
+              "url": "https://netplay.wasmer.app/",
               "description": "NetPlay – Free Online Streaming in Multiple Languages zero ads",
               "badge": "Alternative",
               "icon": "⛩️",
