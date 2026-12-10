@@ -419,10 +419,6 @@
     "status_text": "Community · Updates · Support",
     "links": [
       {
-        "label": "NetAnimo",
-        "url": "https://animo.netmovie.site/"
-      },
-      {
         "label": "NetStream",
         "url": "https://pc.netmovie.site/"
       },
