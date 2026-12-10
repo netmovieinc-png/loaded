@@ -372,14 +372,14 @@
             {
               "id": "web-netmovie",
               "name": "Visit NetMovie",
-              "url": "https://n1.netmovie.site/",
+              "url": "https://netplay.wasmer.app/",
               "description": "Full NetMovie experience in your browser",
               "badge": "NetMovie",
               "icon": "🎬",
               "icon_type": "image",
               "icon_img": "https://raw.githubusercontent.com/netmovieinc-png/loaded/main/assets/logos/xf9r3xj.png",
               "btn_text": "Visit ›",
-              "enabled": true,
+              "enabled": false,
               "order": 1
             },
             {
