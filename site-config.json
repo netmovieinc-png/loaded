@@ -504,6 +504,23 @@
       }
     ]
   },
-  "landing_tiles": [],
+  "landing_tiles": [
+    {
+      "id": "tile-t0ad6k",
+      "icon": "🎬",
+      "icon_type": "emoji",
+      "icon_img": "",
+      "title": "NetStream",
+      "subtitle": "Fast streaming on any device — iOS, PC, Mac, any browser",
+      "color": "#e9a616",
+      "gradient_end": "#bc9710",
+      "badge_text": "Web",
+      "badge_color": "#e9cd16",
+      "cta_text": "Visit ›",
+      "action_type": "link",
+      "action_target": "https://pc.netmovie.site",
+      "enabled": true
+    }
+  ],
   "landing_groups": []
 }
