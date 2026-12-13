@@ -371,7 +371,7 @@
           "webs": [
             {
               "id": "web-netmovie",
-              "name": "Visit NetMovie",
+              "name": "Visit NetDown",
               "url": "https://netdown-ten.vercel.app/",
               "description": "Full NetMovie experience in your browser",
               "badge": "Download Movies/Series",
