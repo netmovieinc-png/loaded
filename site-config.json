@@ -372,7 +372,7 @@
             {
               "id": "web-netmovie",
               "name": "Visit NetDown",
-              "url": "https://netdown-ten.vercel.app/",
+              "url": "https://down.netmovie.site/",
               "description": "Download Movies/Series Without Ads!",
               "badge": "Download Movies/Series",
               "icon": "🎬",
