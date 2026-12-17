@@ -383,19 +383,6 @@
               "order": 1
             },
             {
-              "id": "web-netstream",
-              "name": "Visit NetStream",
-              "url": "https://pc.netmovie.site/",
-              "description": "Fast streaming on any device — iOS, PC, Mac, any browser",
-              "badge": "NetStream",
-              "icon": "⚡",
-              "icon_type": "image",
-              "icon_img": "https://raw.githubusercontent.com/netmovieinc-png/loaded/main/assets/logos/xdjo5a1.png",
-              "btn_text": "Visit ›",
-              "enabled": true,
-              "order": 2
-            },
-            {
               "id": "web-netanimo",
               "name": "Visit NetPlay",
               "url": "https://play.netmovie.site/",
@@ -407,6 +394,19 @@
               "btn_text": "Visit ›",
               "enabled": true,
               "order": 3
+            },
+            {
+              "id": "web-netstream",
+              "name": "Visit NetStream",
+              "url": "https://pc.netmovie.site/",
+              "description": "Fast streaming on any device — iOS, PC, Mac, any browser",
+              "badge": "NetStream",
+              "icon": "⚡",
+              "icon_type": "image",
+              "icon_img": "https://raw.githubusercontent.com/netmovieinc-png/loaded/main/assets/logos/xdjo5a1.png",
+              "btn_text": "Visit ›",
+              "enabled": true,
+              "order": 2
             }
           ]
         }
