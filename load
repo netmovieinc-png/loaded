@@ -46,6 +46,7 @@
 
 "kdrama": "https://kd.netmovie.site/",
 "netanimo": "https://animo.netmovie.site/",
+"down_baseUrl" : "https://movies4u.fast/",
 
 "ad_direct": "https://directyp.org/4/e41420b475d37318a566d81d5aebca16"
 }
