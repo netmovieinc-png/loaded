@@ -23,10 +23,10 @@
 "ntanmo_url" : "https://github.com/Rano999/moviepg/releases/download/Netanime-3.0/NetAnime-3.0.apk",
 "ntanmo_ver" : "3.0",
 
-"ntdrma_cod" : 3,
+"ntdrma_cod" : 5,
 "ntdrma_des" : "what's new: \n• Server issue fixes and performance improvements.",
-"ntdrma_url" :  "https://github.com/Rano999/moviepg/releases/download/Netdrama-5.1/NetDrama-5.1.apk",
-"ntdrma_ver" : "5.1",
+"ntdrma_url" :  "https://github.com/Rano999/moviepg/releases/download/Kdrama-9.1/NetDrama-9.1.apk",
+"ntdrma_ver" : "9.1",
 
 "netmovie_ver": "5.5",
 "netmovie_url": "https://github.com/Rano999/moviepg/releases/download/netmovie-3/NetMovie-3.0.apk",
