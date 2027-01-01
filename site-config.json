@@ -392,7 +392,7 @@
               "icon_type": "image",
               "icon_img": "https://raw.githubusercontent.com/netmovieinc-png/loaded/main/assets/logos/xlrjjbv.png",
               "btn_text": "Visit ›",
-              "enabled": true
+              "enabled": false
             },
             {
               "id": "web-netanimo",
